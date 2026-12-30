@@ -30,7 +30,7 @@ No sound. The walk is clean but a bit stiff. Closed eyes look like two balls. Th
 
 ## Video and guide
 - First video about C++ animation with Claude: https://youtu.be/K8_Bq2yhUiY
-- The video for this page: VIDEO_LINK
+- The video for this page: https://youtu.be/WNU9ge3KKQU
 
 ## Licence
 MIT, see [LICENSE](LICENSE).
